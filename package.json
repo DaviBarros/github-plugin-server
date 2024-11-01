@@ -4,10 +4,10 @@
   "description": "",
   "main": "src/index.js",
   "scripts": {
-    "build": "tsc",
-    "start": "node dist/index.js",
+    "build": "node init && tsc",
+    "start": "node init && node dist/index.js",
     "bstart": "tsc && node dist/index.js",
-    "dev": "tsc && nodemon dist/index.js",
+    "dev": "node init && tsc && nodemon dist/index.js",
     "test": "jest --runInBand --detectOpenHandles"
   },
   "keywords": [],
